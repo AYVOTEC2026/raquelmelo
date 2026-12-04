@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado": "2026-11-12T12:00:00Z",
+  "atualizado": "2026-12-04T18:04:04.759Z",
   "contato": {
     "whatsapp": "5585987261704",
     "mensagemPadrao": "Olá, Raquel! Vim pelo site e gostaria de agendar um horário.",
@@ -9,12 +9,30 @@
     "endereco": "R. Cel. Jaime Rolemberg, 75 - Maraponga, Fortaleza - CE, 60712-175",
     "mapsUrl": "",
     "horarios": [
-      { "dia": "Terça-feira", "horario": "09:00 – 18:00" },
-      { "dia": "Quarta-feira", "horario": "09:00 – 18:00" },
-      { "dia": "Quinta-feira", "horario": "09:00 – 18:00" },
-      { "dia": "Sexta-feira", "horario": "08:00 – 18:00" },
-      { "dia": "Sábado", "horario": "08:00 – 18:00" },
-      { "dia": "Domingo e segunda", "horario": "fechado" }
+      {
+        "dia": "Terça-feira",
+        "horario": "09:00 – 18:00"
+      },
+      {
+        "dia": "Quarta-feira",
+        "horario": "09:00 – 18:00"
+      },
+      {
+        "dia": "Quinta-feira",
+        "horario": "09:00 – 18:00"
+      },
+      {
+        "dia": "Sexta-feira",
+        "horario": "08:00 – 18:00"
+      },
+      {
+        "dia": "Sábado",
+        "horario": "08:00 – 18:00"
+      },
+      {
+        "dia": "Domingo e segunda",
+        "horario": "fechado"
+      }
     ],
     "pagamento": [],
     "google": "",
@@ -63,18 +81,33 @@
     "texto": "No salão, usamos a **STIJL**, linha francesa de nutrição com algas marinhas.",
     "linha": "Linha Hydra Glow · Hidra Brilho",
     "itens": [
-      { "nome": "Shampoo Balanceado", "detalhe": "Hidratação emoliente anti-frizz" },
-      { "nome": "Máscara Restauradora", "detalhe": "Hidratação emoliente anti-frizz" },
-      { "nome": "Leave-in e Terapia Noturna", "detalhe": "Tratamento 2 em 1" },
-      { "nome": "Sérum Zero Frizz", "detalhe": "" },
-      { "nome": "Máscara Bioliquida S.O.S Capilar", "detalhe": "" }
+      {
+        "nome": "Shampoo Balanceado",
+        "detalhe": "Hidratação emoliente anti-frizz"
+      },
+      {
+        "nome": "Máscara Restauradora",
+        "detalhe": "Hidratação emoliente anti-frizz"
+      },
+      {
+        "nome": "Leave-in e Terapia Noturna",
+        "detalhe": "Tratamento 2 em 1"
+      },
+      {
+        "nome": "Sérum Zero Frizz",
+        "detalhe": ""
+      },
+      {
+        "nome": "Máscara Bioliquida S.O.S Capilar",
+        "detalhe": ""
+      }
     ],
     "botao": "Agendar um tratamento"
   },
   "videos": {
     "mostrar": true,
     "script": "Vídeos",
-    "serif": "do salão",
+    "serif": "de nossos serviços",
     "subtitulo": "Veja o trabalho de perto",
     "texto": "Do primeiro toque à finalização: veja como cada detalhe é feito no salão, com calma e técnica."
   },
