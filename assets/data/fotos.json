@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado": "2026-11-10T12:00:00Z",
+  "atualizado": "2026-12-04T17:53:42.071Z",
   "topo": [
     {
       "id": "retrato",
@@ -185,7 +185,7 @@
           "largura": 1080,
           "altura": 1080,
           "antesDepois": true,
-          "legenda": "Loiro claro",
+          "legenda": "Mechas Loiro Manteiga",
           "descricao": "Antes e depois: loiro ondulado com raiz escura fica loiro claro, liso e uniforme"
         },
         {
@@ -287,6 +287,31 @@
       "subtitulo": "Rosa, lilás, azul e muito mais",
       "texto": "Cores vivas com preparo do fio e orientação de manutenção, para a cor durar bonita por mais tempo.",
       "fotos": []
+    },
+    {
+      "id": "galeria-ns29v",
+      "script": "Ultimate Repair",
+      "serif": "A linha Wella Professionals",
+      "subtitulo": "Você precisa conhcer!",
+      "texto": "É um tratamento de reparação capilar de ação rápida (com promessa de efeito em até 90 segundos) voltado para fios danificados, quebradiços, quimicamente tratados ou expostos a calor e agressões externas.",
+      "fotos": [
+        {
+          "id": "f20261204144733d3v7",
+          "arquivo": "assets/fotos/galeria-ns29v-20261204-144733-d3v7",
+          "larguras": [
+            600,
+            1200
+          ],
+          "formatos": [
+            "jpg"
+          ],
+          "largura": 3024,
+          "altura": 4032,
+          "antesDepois": false,
+          "legenda": "",
+          "descricao": ""
+        }
+      ]
     }
   ],
   "produtos": [
